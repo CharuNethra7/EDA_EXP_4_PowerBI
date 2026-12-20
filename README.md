@@ -1,10 +1,10 @@
-**Lab Experiment 4: Bivariate Analysis for Sales Data using Power BI**
+## Lab Experiment 4: Bivariate Analysis for Sales Data using Power BI
 
-**Aim**
+## Aim
 
 To perform data preparation and bivariate analysis on sales data using Power BI, create DAX measures, visualize relationships between variables, and develop an interactive Bivariate Sales Analysis Report.
 
-**Procedure**
+## Procedure
 
 **1.Import Data**
 
@@ -69,8 +69,10 @@ Create the following measures:
     Add meaningful titles to the visualizations.
     Analyze the results and identify useful business insights.      
 
-**Output**
+## Output
+
+<img width="1647" height="931" alt="image" src="https://github.com/user-attachments/assets/4a11a07a-41a2-45e7-bcf5-bc68b944b187" />
 
 
-**Result**
+## Result:
 Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
